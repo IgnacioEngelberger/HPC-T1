@@ -1,0 +1,63 @@
+# Compiled C++ executables
+primes/main_serial
+primes/main_omp_static
+primes/main_omp_dynamic
+primes/main_omp_guided
+
+# Object files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Results and output
+results/
+*.json
+!.vscode/*.json
+
+# IDE
+.vscode/
+!.vscode/c_cpp_properties.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# LaTeX auxiliary files (if you generate reports)
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
+*.log
+*.bbl
+*.blg
